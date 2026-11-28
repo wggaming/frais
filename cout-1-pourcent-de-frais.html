@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Page thématique (lue par Google), 28/11/2026. Calcul : capital × (1,05 × (1 − frais))^années, frais prélevés chaque année sur l'encours. -->
+<title>1 % de frais par an : combien ça coûte vraiment sur 10, 20 et 30 ans</title>
+<link rel="canonical" href="https://frais.wagramconseil.fr/cout-1-pourcent-de-frais.html">
+<meta name="description" content="1 % de frais par an sur 10 000 € placés à 5 % : 4 831 € de moins après 20 ans, 11 250 € après 30 ans. Tableau 0,5 %, 1 %, 2 % et calcul gratuit de tes frais.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ce que me coûtent mes frais">
+<meta property="og:title" content="Ce que coûte vraiment 1 % de frais par an">
+<meta property="og:description" content="1 % de frais par an sur 10 000 € placés à 5 % : 4 831 € de moins après 20 ans, 11 250 € après 30 ans. Tableau 0,5 %, 1 %, 2 % et calcul gratuit de tes frais.">
+<meta property="og:url" content="https://frais.wagramconseil.fr/cout-1-pourcent-de-frais.html">
+<meta property="og:image" content="https://frais.wagramconseil.fr/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="site.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.6}
+.wrap{max-width:820px;margin:0 auto;padding:24px max(16px,env(safe-area-inset-left,0px)) 64px;display:flex;flex-direction:column;gap:22px}
+h1,h2{font-family:var(--f-display);text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:clamp(30px,6vw,46px);font-weight:800}
+h2{font-size:23px;font-weight:800}
+p{margin:0} a{color:var(--accent)}
+.eyebrow{font:600 12px var(--f-num);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.lede{color:var(--muted);max-width:64ch;margin-top:10px}
+.top{display:flex;justify-content:space-between;gap:12px;font-size:14px;font-weight:600}
+.top a{color:var(--muted);text-decoration:none}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+.cta{flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;font:700 16px var(--f-body);padding:13px 22px;border-radius:12px;background:var(--accent);color:var(--accent-ink);text-decoration:none}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+summary{font-weight:700;cursor:pointer}
+details p{color:var(--muted);margin-top:8px;font-size:15px}
+.faq{display:flex;flex-direction:column;gap:10px}
+footer{font-size:13px;color:var(--muted);text-align:center} footer a{color:inherit}
+</style>
+<style>
+.tw{overflow-x:auto}
+table.t{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+table.t th,table.t td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+table.t th:first-child,table.t td:first-child{text-align:left}
+</style>
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "1 % de frais par an : combien ça coûte vraiment sur 10, 20 et 30 ans",
+  "description": "1 % de frais par an sur 10 000 € placés à 5 % : 4 831 € de moins après 20 ans, 11 250 € après 30 ans. Tableau 0,5 %, 1 %, 2 % et calcul gratuit de tes frais.",
+  "inLanguage": "fr-FR",
+  "datePublished": "2026-11-28",
+  "dateModified": "2026-11-28",
+  "url": "https://frais.wagramconseil.fr/cout-1-pourcent-de-frais.html",
+  "image": "https://frais.wagramconseil.fr/og.png",
+  "author": {
+   "@type": "Organization",
+   "name": "WG Conseil",
+   "url": "https://wagramconseil.fr/"
+  },
+  "publisher": {
+   "@type": "Organization",
+   "name": "WG Conseil",
+   "url": "https://wagramconseil.fr/"
+  },
+  "isPartOf": {
+   "@type": "WebSite",
+   "name": "Ce que me coûtent mes frais",
+   "url": "https://frais.wagramconseil.fr/"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Combien coûte 1 % de frais par an sur 20 ans ?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Sur 10 000 € placés à 5 % par an, 1 % de frais prélevés chaque année laisse 21 702 € après 20 ans au lieu de 26 533 € sans frais : 4 831 € de moins, soit 18 % du capital final."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Pourquoi 1 % de frais coûte plus que 1 % du capital ?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Parce que les frais sont prélevés chaque année sur un capital qui grossit, et que l'argent prélevé ne rapporte plus d'intérêts. Sur 30 ans, 1 % par an fait perdre 26 % du capital final dans notre exemple."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Quelle différence entre 0,5 %, 1 % et 2 % de frais ?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Sur 10 000 € à 5 % par an pendant 20 ans : 24 002 € avec 0,5 % de frais, 21 702 € avec 1 %, 17 714 € avec 2 %, contre 26 533 € sans frais."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Et avec des versements de 200 € par mois ?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "48 000 € versés en 20 ans deviennent environ 81 500 € à 5 % par an sans frais, et environ 72 600 € avec 1 % de frais par an : près de 8 900 € d'écart."
+    }
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Ce que me coûtent mes frais",
+    "item": "https://frais.wagramconseil.fr/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Le coût de 1 % de frais",
+    "item": "https://frais.wagramconseil.fr/cout-1-pourcent-de-frais.html"
+   }
+  ]
+ }
+]
+</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top"><a href="index.html">← Ce que me coûtent mes frais</a><a href="simulateur.html">Calculer mes frais</a></nav>
+  <header>
+    <span class="eyebrow">Calcul vérifiable · 28 novembre 2026</span>
+    <h1 style="margin-top:10px">Ce que coûte vraiment 1 % de frais par an</h1>
+    <p class="lede">1 % paraît peu. Mais les frais sont prélevés chaque année, sur un capital qui grossit, et l'argent prélevé ne rapporte plus rien. Sur 20 ou 30 ans, l'addition change d'échelle.</p>
+  </header>
+  <div class="card cta"><p><b>Tes frais à toi, en 2 minutes.</b> Banque, assurance-vie et PEA additionnés sur 20 ans, intérêts perdus compris. Gratuit, sans inscription.</p><a class="btn" href="simulateur.html" id="cta">Calculer mes frais</a></div>
+  <section class="card"><h2>10 000 € placés à 5 % par an</h2>
+    <div class="tw"><table class="t">
+      <tr><th>Frais par an</th><th>Après 10 ans</th><th>Après 20 ans</th><th>Après 30 ans</th></tr>
+      <tr><td>Aucun</td><td>16 289 €</td><td>26 533 €</td><td>43 219 €</td></tr>
+      <tr><td>0,5 %</td><td>15 493 €</td><td>24 002 €</td><td>37 185 €</td></tr>
+      <tr><td><b>1 %</b></td><td><b>14 731 €</b></td><td><b>21 702 €</b></td><td><b>31 969 €</b></td></tr>
+      <tr><td>2 %</td><td>13 309 €</td><td>17 714 €</td><td>23 576 €</td></tr>
+    </table></div>
+    <ul><li>Avec 1 % de frais : <b>4 831 € de moins après 20 ans</b> (18 % du capital final), <b>11 250 € de moins après 30 ans</b> (26 %).</li><li>Avec 2 % : près de 9 000 € de moins après 20 ans, un tiers du capital final.</li></ul>
+  </section>
+  <section class="card"><h2>Avec 200 € par mois</h2><ul><li>En 20 ans, tu verses 48 000 €.</li><li>Sans frais, à 5 % par an : environ 81 500 €.</li><li>Avec 1 % de frais par an : environ 72 600 €, soit près de 8 900 € de moins.</li></ul></section>
+  <section class="card"><h2>Où se cachent ces frais</h2><ul><li>Assurance-vie : frais de gestion du contrat, frais sur versement, et frais internes des fonds en unités de compte.</li><li>PEA et compte-titres : droits de garde, frais d'ordre, frais courants des fonds.</li><li>Compte bancaire : cotisation de carte, tenue de compte, commissions d'intervention. Ce ne sont pas des pourcentages, mais ils se cumulent aussi sur 20 ans.</li></ul><p>Le simulateur additionne les trois avec tes propres montants, puis le détail à <span class="js-price">1 €</span> montre ligne par ligne où part l'argent et ce que tu garderais avec des frais bas.</p></section>
+  <section class="card"><h2>Comment ce calcul est fait</h2><p>Chaque année, le capital rapporte 5 % puis les frais sont prélevés sur l'encours : capital × (1,05 × (1 − frais)) puissance le nombre d'années. Les versements mensuels suivent la même règle, au prorata du mois. Sans impôts ni inflation. 5 % est un exemple, pas une promesse de rendement.</p></section>
+  <section style="display:flex;flex-direction:column;gap:12px"><h2>Questions fréquentes</h2><div class="faq">
+    <details><summary>Combien coûte 1 % de frais par an sur 20 ans ?</summary><p>Sur 10 000 € placés à 5 % par an, 1 % de frais prélevés chaque année laisse 21 702 € après 20 ans au lieu de 26 533 € sans frais : 4 831 € de moins, soit 18 % du capital final.</p></details>
+    <details><summary>Pourquoi 1 % de frais coûte plus que 1 % du capital ?</summary><p>Parce que les frais sont prélevés chaque année sur un capital qui grossit, et que l'argent prélevé ne rapporte plus d'intérêts. Sur 30 ans, 1 % par an fait perdre 26 % du capital final dans notre exemple.</p></details>
+    <details><summary>Quelle différence entre 0,5 %, 1 % et 2 % de frais ?</summary><p>Sur 10 000 € à 5 % par an pendant 20 ans : 24 002 € avec 0,5 % de frais, 21 702 € avec 1 %, 17 714 € avec 2 %, contre 26 533 € sans frais.</p></details>
+    <details><summary>Et avec des versements de 200 € par mois ?</summary><p>48 000 € versés en 20 ans deviennent environ 81 500 € à 5 % par an sans frais, et environ 72 600 € avec 1 % de frais par an : près de 8 900 € d'écart.</p></details>
+  </div></section>
+  <p>À lire aussi : <a href="frais-assurance-vie.html">Frais d'assurance-vie</a> · <a href="frais-pea.html">Frais de PEA</a> · <a href="frais-bancaires.html">Frais bancaires</a> · <a href="index.html#methode">méthode et sources</a></p>
+  <p style="font-size:14px;color:var(--muted)">Ces chiffres sont des exemples de calcul, pas un conseil en placement : le site ne recommande aucun produit ni aucun établissement.</p>
+  <footer><p>© 2026 WG Conseil · <a href="index.html">Ce que me coûtent mes frais</a> · <a class="js-mail" href="mailto:matthieu@wagramconseil.fr">matthieu@wagramconseil.fr</a> · <a href="legal.html">Mentions légales, CGV, confidentialité</a></p></footer>
+</div>
+<script src="reglages.js"></script>
+<script src="stats.js"></script>
+<script>document.getElementById('cta').addEventListener('click',function(){if(window.track) track('frais-1pc-clic-test');});</script>
+</body>
+</html>
