@@ -1,5 +1,7 @@
 # Ce que me coûtent mes frais
 
+**Site en ligne : [frais.wagramconseil.fr](https://frais.wagramconseil.fr/)** · tous les jeux et simulateurs : [jeux.wagramconseil.fr/nos-jeux.html](https://jeux.wagramconseil.fr/nos-jeux.html) · [vote.wagramconseil.fr](https://vote.wagramconseil.fr/) · [frais.wagramconseil.fr](https://frais.wagramconseil.fr/) · [freelance.wagramconseil.fr](https://freelance.wagramconseil.fr/)
+
 Simulateur statique (GitHub Pages) servi à https://frais.wagramconseil.fr : frais de banque, d'assurance-vie et de PEA additionnés sur 20 ans, intérêts perdus compris. Total gratuit, détail à 1 €. Pas d'étape de construction : chaque fichier est servi tel quel.
 
 ## Où modifier quoi
