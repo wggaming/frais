@@ -119,6 +119,7 @@ tr.tot td{font-weight:800;border-bottom:0}
  }
 ]
 </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ce que me coûtent mes frais", "item": "https://frais.wagramconseil.fr/"}, {"@type": "ListItem", "position": 2, "name": "Le simulateur", "item": "https://frais.wagramconseil.fr/simulateur.html"}]}</script>
 </head>
 <body>
 <div class="wrap">
@@ -140,6 +141,7 @@ tr.tot td{font-weight:800;border-bottom:0}
 
     <section class="lock" id="lock">
       <h3>Où part ton argent, ligne par ligne</h3>
+      <p class="lock-gain" id="lock-gain" hidden></p>
       <ul>
         <li>Le détail de chaque frais : carte, tenue de compte, frais sur versements, gestion, fonds, droits de garde, ordres</li>
         <li>Ce que tu garderais avec des frais bas, enveloppe par enveloppe</li>
@@ -147,6 +149,7 @@ tr.tot td{font-weight:800;border-bottom:0}
         <li>Tes vrais taux de frais, la durée (10 à 30 ans) et le rendement de ton choix, autant de simulations que tu veux</li>
       </ul>
       <a class="btn primary" id="pay" href="acheter.html">Voir le détail pour 1 €</a>
+      <p class="rassure">Paiement unique, sans abonnement, sur la page sécurisée de Mollie. Accès immédiat sur cet appareil : tes réponses sont gardées.</p>
       <form class="code" id="codef"><input id="codein" placeholder="J'ai déjà un code" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Ton code"><button class="btn" type="submit">Activer</button></form>
       <div class="msg" id="codemsg" role="status"></div>
     </section>

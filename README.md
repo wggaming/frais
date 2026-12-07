@@ -12,7 +12,7 @@ Simulateur statique (GitHub Pages) servi à https://frais.wagramconseil.fr : fra
 | Un chiffre par défaut : frais bancaires moyens, frais d'assurance-vie, frais des fonds, plafonds PEA, rendements, durée | `js/hypotheses.js` (et la source sur `index.html#methode`) |
 | Une question, un choix de réponse, son texte d'aide, une réponse par défaut | `js/questions.js` |
 | La façon de calculer (frais sur versement, gestion, intérêts perdus, profil « frais bas ») | `js/calcul.js` |
-| Le résultat, l'encart payant, la page A4 en PDF | `js/simulateur.js` |
+| Le résultat, l'encart payant (dont l'accroche « Avec des frais bas, tu garderais environ… », affichée au-delà de 500 €), la page A4 en PDF | `js/simulateur.js` |
 | Une couleur (dont celles des trois enveloppes) | `site.css` (et les couleurs `hex` de `CATS` dans `js/simulateur.js` pour le PDF) |
 | Les textes de l'accueil, la méthode et les sources | `index.html` |
 | Les questions fréquentes (lues par Google et ses réponses IA) : si un chiffre moyen change dans `js/hypotheses.js`, le changer aussi ici | `index.html` (bloc « Questions fréquentes » et sa copie dans le bloc `application/ld+json` en haut) |

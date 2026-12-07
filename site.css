@@ -18,3 +18,6 @@
   --bg:#101512; --surface:#18201c; --ink:#e7ece9; --muted:#9aa7a0; --line:#2a342f; --soft:#212a25;
   --accent:#4fc7a6; --accent-ink:#06140f; --loss:#ff8a72; --warn:#4a3d0a; --warnink:#ffe9a0;
   --c-bank:#8aa3ff; --c-av:#f0a54c; --c-pea:#4fc7a6; color-scheme:dark}
+
+/* Encart payant : accroche chiffrée et réassurance (07/12) */
+.lock-gain{font-weight:700;margin:6px 0 10px}.lock .rassure{font-size:13.5px;color:var(--muted);margin:8px 0 12px;text-align:center}
