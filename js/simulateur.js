@@ -54,6 +54,9 @@ function showResults() {
     return '<div class="bar"><div class="l"><span>' + c.n + '</span><b>' + fmtE(R[c.k].total) + '</b></div><div class="t"><i style="width:' + Math.max(1.5, R[c.k].total / max * 100) + '%;background:var(' + c.c + ')"></i></div></div>';
   }).join('');
   document.getElementById('r-note').textContent = 'Estimation indicative en euros courants, hors fiscalité. Rendements avant frais retenus : ' + fmtP(pv(A.rE, H.rE)) + ' pour le fonds euros, ' + fmtP(pv(A.rA, H.rA)) + ' pour les actions et les fonds. Frais moyens du marché quand tu ne donnes pas les tiens (sources sur la page d\'accueil). Ce n\'est pas un conseil en investissement : le simulateur ne recommande aucun produit.';
+  /* Accroche de l'encart payant : l'écart global avec des frais bas (le détail par enveloppe reste payant). */
+  var ltot0 = CATS.reduce(function (s, c) { return s + (L[c.k] ? L[c.k].total : 0); }, 0), g0 = Math.round(Math.max(0, tot - ltot0) / 100) * 100, lg = document.getElementById('lock-gain');
+  if (lg) { lg.hidden = g0 < 500; lg.textContent = 'Avec des frais bas, tu garderais environ ' + fmtE(g0) + ' de plus sur ' + y + ' ans. Le détail montre où, enveloppe par enveloppe.'; }
   renderDetail();
   refreshAccess();
   loadPdfLibs().catch(function () {});
